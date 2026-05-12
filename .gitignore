@@ -4,6 +4,9 @@ node_modules/
 dist/
 build/
 
+# Legacy web frontend is no longer tracked in this repo
+Frontend/
+
 # Secrets / local environment
 .env
 *.env
