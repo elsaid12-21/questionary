@@ -1,0 +1,34 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Generated files
+**/*.g.dart
+**/*.freezed.dart
+
+# Platform folders (recreate via `flutter create .`)
+# Keep them in version control if customized:
+# android/
+# ios/
+# linux/
+# macos/
+# windows/
+# web/
+
+# Local env / secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db

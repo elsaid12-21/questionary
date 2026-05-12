@@ -1,0 +1,27 @@
+Backend/.venv/
+.venv/
+node_modules/
+dist/
+build/
+
+# Secrets / local environment
+.env
+*.env
+Backend/.env
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local generated app/backend data
+Backend/chroma_data/
+Backend/user_files/
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
